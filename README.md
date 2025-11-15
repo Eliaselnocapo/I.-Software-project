@@ -1,10 +1,10 @@
-# 🚀 Proyecto Albergue Chihii
+#  Proyecto Albergue Chihii
 
 Aplicación de escritorio en Python (Tkinter) para la gestión integral de un albergue de animales, incluyendo registros, adopciones, historial médico y gestión de usuarios.
 
 ---
 
-## 🔧 Instalación y Configuración
+##  Instalación y Configuración
 
 Sigue estos pasos para ejecutar el proyecto en tu máquina local.
 
@@ -42,7 +42,7 @@ Sigue estos pasos para ejecutar el proyecto en tu máquina local.
 
 ---
 
-### 3. 🗄️ Configuración de la Base de Datos (Local)
+### 3. Configuración de la Base de Datos (Local)
 
 Para que la aplicación funcione, necesita conectarse a la base de datos `AlbergueChihii`.
 
@@ -88,7 +88,7 @@ Para que la aplicación funcione, necesita conectarse a la base de datos `Alberg
 ---
 ---
 
-### 4. 📦 Creación del Ejecutable (.exe)
+### 4.  Creación del Ejecutable (.exe)
 
 Para distribuir esta aplicación sin necesidad de que otros instalen Python, puedes crear un archivo `.exe` único usando **PyInstaller**.
 
@@ -115,7 +115,7 @@ Para distribuir esta aplicación sin necesidad de que otros instalen Python, pue
 
 ---
 
-## 🏃 Cómo usar el proyecto
+##  Cómo usar el proyecto
 
 1.  **Modo Desarrollo:**
     * Asegúrate de tener tu `venv` activado y tu servidor MySQL corriendo.
